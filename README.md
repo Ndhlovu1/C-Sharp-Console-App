@@ -5,9 +5,9 @@
 
 ### Using CMD Palet
 
-1. Ctrl + Shift + P
+1. `Ctrl + Shift + P` to open the command pallet in vsCode
 
-2. .net new project : click first option and see a nice list
+2. `.net new project` : click first option and see a nice list
 
 3. Select a Console App
 
@@ -15,7 +15,7 @@
 
 5. Give it a name
 
-6. After Enter -> Click Create Project and put it in a folder with the same name as it is useful
+6. After Enter -> Click `Create Project` and put it in a folder with the same name as it is useful
 
 7. Trust the authors and you are done
 
